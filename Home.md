@@ -4,4 +4,5 @@
 * Rich notification essentially push notifications that support photos, videos, gifs and even audio. They can also include interactive buttons also.
 * By using Rich Notifications you can provide an effective UI to your notifications. Below screenshots shows the importance of Rich Notifications from old Push Notifications:
 
+![](https://media.giphy.com/media/6278bDLfmXeoo9gAnz/giphy.gif)
 ![](https://thenextscoop.com/wp-content/uploads/2017/12/Rich-Push-Notification.gif)
